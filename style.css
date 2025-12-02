@@ -1,0 +1,132 @@
+/* --- Body --- */
+body {
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Container --- */
+#introBox, #gameContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #fff;
+  padding: 5vw;       /* ปรับ padding ตามหน้าจอ */
+  border-radius: 12px;
+  width: 90%;         /* ขยายตามหน้าจอ */
+  max-width: 500px;   /* ไม่เกิน 500px */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  border: 2px solid #222;
+}
+
+/* --- Header --- */
+#introBox h2, #gameContainer h1 {
+  margin-bottom: 3vw;
+  font-size: 6vw;     /* ขนาดปรับตามหน้าจอ */
+  font-weight:600;
+}
+#introBox p {
+  font-size: 4vw;
+  line-height:1.5;
+  margin-bottom:5vw;
+}
+
+/* --- Buttons --- */
+#introBox button,
+#restartContainer button{
+  font-size: 4vw;         /* ขนาดปุ่มปรับตามหน้าจอ */
+  padding: 3vw 5vw;
+  border-radius: 25px;
+  border:2px solid #222;
+  background:#fff;
+  color:#222;
+  cursor:pointer;
+  transition:0.2s;
+  width: 80%;             /* กว้างตาม container */
+  max-width: 300px;
+  touch-action: manipulation;  /* ช่วยมือถือ */
+}
+#giftBox button {
+  border: none;
+}
+
+#introBox button:hover,
+#restartContainer button:hover{
+  background:#222; color:#fff; transform:scale(1.05);
+}
+#answersBox button {
+  font-size: 18px;
+  width: 100%;
+  max-width: 300px;       /* ไม่ให้ใหญ่เกิน */
+  padding: 12px 0;        /* ความสูงของปุ่ม */
+  margin: 12px 0;         /* ช่องว่างระหว่างปุ่ม */
+  border-radius: 12px;    /* ขอบโค้งนุ่ม */
+  border: none;           /* ลบกรอบเดิม */
+  background: linear-gradient(135deg, #e0e6e4, #e0eae5); /* สีไล่โทนสวย */
+  color: #222;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* เงาเล็กๆ */
+  transition: all 0.2s ease-in-out;
+}
+
+#answersBox button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #fda085, #f6d365); /* สลับโทนเวลา hover */
+}
+
+
+#answersBox button:hover {
+  background: #bbb;
+}
+
+/* --- Question Box --- */
+#questionBox {
+  font-size:5vw;
+  font-weight:700;
+  margin:10vw 0 5vw;
+  line-height:1.4;
+}
+
+/* --- Score --- */
+#scoreBox {
+  margin-top:4vw;
+  font-size:4.5vw;
+  font-weight:700;
+}
+
+/* --- Gift Box --- */
+#giftBox {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  margin-top:5vw;
+  min-width:50%;
+  padding:10vw;
+  border-radius:15px;
+  background:#f59292;
+}
+#giftBox button {
+  font-size:15vw;   /* กล่องใหญ่ ปรับตามหน้าจอ */
+  width: 15vw;
+  height: 15vw;
+  margin:3vw;
+}
+
+/* --- Canvas --- */
+#pixelCanvas {
+  width: 100%;
+  height: auto;
+  max-height: 200px;
+  display: block;
+  margin: 5vw auto;
+}

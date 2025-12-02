@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>เกมทายใจครบรอบ 11 เดือน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div id="introBox">
+  <h1>ยินดีต้อนรับคุณหมูสู่เกมทายใจ💖</h1>
+  <p>กติกา: ตอบคำถาม 10 ข้อให้เต็มคะแนนจะคำนวณเพื่อลดจำนวนของขวัญ ถ้าคุณเล่นได้คะแนนน้อย กล่องของขวัญก็จะลดลง (เล่นใหม่หลังจบเกมได้)</p>
+  <button id="startBtn">เริ่มเกม</button>
+</div>
+
+<div id="gameContainer" style="display:none;">
+  <h1>ยินดีต้อนรับคุณหมูสู่เกมทายใจ💖</h1>
+  <div id="questionBox"></div>
+  <div id="answersBox"></div>
+  <div id="scoreBox"></div>
+<div id="restartContainer"></div>  <!-- สำหรับปุ่มเล่นอีกครั้ง -->
+<div id="giftBox" style="display:none"></div>
+  <canvas id="pixelCanvas" width="500" height="200"></canvas>
+</div>
+
+  <script src="game.js"></script>
+</body>
+</html>
